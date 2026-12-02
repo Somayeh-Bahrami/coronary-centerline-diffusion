@@ -180,6 +180,9 @@ scripts/leaf_bound_check.py         Exact linear-ordering bound and permutation
 scripts/build_optimal_order_dataset.py
 scripts/verify_optimal_order_dataset.py
 scripts/build_branch_token_dataset.py
+scripts/analyze_severed_mass.py     Severed mass of broken tree edges
+scripts/analyze_gt_perturbations.py Controlled ground-truth perturbations
+scripts/analyze_anatomical_priors.py Class-mean and oracle nearest-train baselines
 
 configs/h384_ordering_50k_dfs.yaml
 configs/h384_ordering_50k_optimal.yaml
