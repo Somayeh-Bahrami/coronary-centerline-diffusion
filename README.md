@@ -346,10 +346,10 @@ The current audited repository state contains 81 passing tests.
   difference from the per-sample files. The DFS records there are one training
   seed; the remaining two seed replicates behind the reported mean ± SD are
   archived outside Git and listed in the artifact manifest.
--  Checkpoints and packaged datasets are distributed outside Git and verified against the artifact
-  manifest.
+- Checkpoints are not stored in Git and are available from the author on
+  request. Packaged datasets can be rebuilt from ImageCAS with
+  `build_dataset_v3.py` and verified against the artifact manifest.
 - The test split remains untouched at the current project stage.
-
 ## License and citation
 
 The source code is released under the [MIT License](LICENSE). Citation
