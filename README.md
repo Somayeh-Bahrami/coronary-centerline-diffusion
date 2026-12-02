@@ -1,7 +1,6 @@
 # Counting Is Not Connecting
 
-## Topology-aware evaluation of two-view coronary centerline diffusion
-
+## Point-Set Accuracy and Tree Connectivity
 This repository contains the data-generation, conditional-diffusion, and
 topology-aware evaluation code for reconstructing 3D coronary centerlines
 from two synthetic X-ray angiographic projections.
