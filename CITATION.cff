@@ -1,19 +1,15 @@
 cff-version: 1.2.0
 message: >-
-  If you use this software or its derived evaluation protocol, please cite the
-  repository release. The associated manuscript citation will be added after
-  submission.
+  If you use this software, please cite it using the metadata below.
 title: >-
-  Counting Is Not Connecting: Topology-Aware Evaluation of Two-View Coronary
-  Centerline Diffusion
+  Counting Is Not Connecting: Point-Set Accuracy and Tree Connectivity
+  Dissociate in Two-View Coronary Centerline Diffusion
 type: software
 authors:
   - family-names: Bahrami
     given-names: Somayeh
     affiliation: Georgia Institute of Technology
-  - family-names: Zhu
-    given-names: Bo
-    affiliation: Georgia Institute of Technology
+    email: sbahrami9@gatech.edu
 repository-code: https://github.com/Somayeh-Bahrami/coronary-centerline-diffusion
 url: https://github.com/Somayeh-Bahrami/coronary-centerline-diffusion
 license: MIT
@@ -25,4 +21,3 @@ keywords:
   - diffusion model
   - topology-aware evaluation
   - medical image reconstruction
-
