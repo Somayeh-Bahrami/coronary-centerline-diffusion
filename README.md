@@ -1,6 +1,6 @@
 # Counting Is Not Connecting
 
-## Point-Set Accuracy and Tree Connectivity
+## Point-Set Accuracy and Tree Connectivity Dissociate in Two-View Coronary Centerline Diffusion
 This repository contains the data-generation, conditional-diffusion, and
 topology-aware evaluation code for reconstructing 3D coronary centerlines
 from two synthetic X-ray angiographic projections.
