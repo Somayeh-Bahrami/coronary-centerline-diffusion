@@ -101,17 +101,29 @@ Topology-aware metrics, computed using the supplied ground-truth graph:
 - fraction of broken edges at a multiple of ground-truth edge length;
 - largest connected-component fraction (LCC);
 - reconstructed-to-ground-truth tree-length ratio;
-- severed mass (see the note below); and
+- severed mass (see the note below);
+- largest connected-component fraction (LCC);
+- reconstructed-to-ground-truth tree-length ratio;
+- severed mass (`scripts/analyze_severed_mass.py`); and
+- crop violations.
 - crop violations.
 
 The topology is supplied for analysis; this repository does not claim
 autonomous topology recovery. Sampling also uses the ground-truth point count.
 
-**Not yet in this repository.** Severed mass, the broken-edge threshold sweep,
-the oracle nearest-training-tree baseline, the ground-truth perturbation
-experiments, the 1D flow model, and the figure scripts reported in the
-manuscript were produced by separate analysis scripts that are not included
-here. The class-mean template baseline is included (`ddim_eval.py --mean-shape`).
+autonomous topology recovery. Sampling also uses the ground-truth point count.
+
+**Analysis scripts.** Severed mass, the ground-truth perturbation experiments,
+and the TRAIN-only anatomical-prior baselines (class-mean template and oracle
+nearest training tree) are in `scripts/`; see
+[Additional analyses](#additional-analyses). The class-mean template baseline
+is also available through `ddim_eval.py --mean-shape`.
+
+**Not yet in this repository.** The broken-edge threshold sweep, the 1D flow
+model, and the figure scripts reported in the manuscript were produced by
+separate analysis scripts that are not included here.
+
+## Main finding
 
 ## Main finding
 
