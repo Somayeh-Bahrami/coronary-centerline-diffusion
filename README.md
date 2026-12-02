@@ -101,12 +101,9 @@ Topology-aware metrics, computed using the supplied ground-truth graph:
 - fraction of broken edges at a multiple of ground-truth edge length;
 - largest connected-component fraction (LCC);
 - reconstructed-to-ground-truth tree-length ratio;
-- severed mass (see the note below);
-- largest connected-component fraction (LCC);
-- reconstructed-to-ground-truth tree-length ratio;
 - severed mass (`scripts/analyze_severed_mass.py`); and
 - crop violations.
-- crop violations.
+
 
 The topology is supplied for analysis; this repository does not claim
 autonomous topology recovery. Sampling also uses the ground-truth point count.
